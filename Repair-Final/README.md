@@ -49,6 +49,6 @@ python -B scripts/sensitivity.py
 1. 先读 [PLAN.md](PLAN.md)。`src/heads.py` 锁定原始输入、训练分类头并检查每个反馈单元。`src/fit.py` 生成候选和保存逐项开发分数。两步都只对非测试集做推断。
 2. `src/synthetic.py` 用已知结果的模拟分数核对主分析和第二套核算代码。`src/diagnose.py`、`src/sealaux.py` 分别核对训练标签和额外的描述性统计。`src/verify.py` 独立复算已保存的权重更新、开发集指标、反馈配对和入选模型。
 3. `src/score.py freeze` 写入冻结记录。`src/score.py evaluate` 为一次性执行，已有开始标记时拒绝重新运行。仓库保留了开发集选择复算所需的 `run/choices.npz`，测试分数是 `run/heldout.npz`。日常复核使用上面的 replay.py。
-4. `src/analysis.py` 生成主分析，`src/audit_test.py` 以另一种算法独立复算，`src/secondary.py` 生成描述性表格。所有实验阶段均有 AI 辅助，未将程序交叉核验视为独立人工审核。
+4. `src/analysis.py` 生成主分析，`src/audit_test.py` 以另一种算法独立复算，`src/secondary.py` 生成描述性表格。项目框架、核心研究问题与最终科学判断均由作者本人主导，AI 工具在迭代循环中辅助方案起草、代码执行、结果分析、制图与文本润色（详见英文报告第 8 页 9.3 节）。
 
 本轮没有运行完整的 v2 设想。未增加 Waterbirds 或旋转实验，没有完成两人语义标注，沿用已固定的初始训练配置。提案、先前 pilot 和历史开发结果均早于这轮锁定。旧版本的跨后端浮点容差检查仍为失败，780 个候选超差而类别预测保持一致。本轮使用相同 CPU 后端按原算序验证，覆盖范围在报告第 8 页说明。

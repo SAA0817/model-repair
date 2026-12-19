@@ -4,11 +4,11 @@
 
 [Read the report](Repair-Final/output/pdf/Junqi_Mao_Model_Repair_Final.pdf) · [Editable Word copy](Repair-Final/output/docx/Junqi_Mao_Model_Repair_Final.docx) · [中文说明](Repair-Final/README.md) · [Reproduction guide](docs/reproduction.md)
 
-A cat–dog classifier makes mistakes near windows. Given just four labeled mistakes, should all four come from windows, or should half come from a second context? This project tests how the resulting edits behave on images in two contexts excluded during repair, **bed** and **car**.
+A cat–dog classifier mislabels a dog photographed near a window. Given a fixed budget of four labeled mistakes, should all four come from window scenes or be split with a second context? This study tests how the resulting linear edits behave on two contexts excluded during repair: **bed** and **car**.
 
 ## Main findings
 
-For greedy sparse repair, splitting feedback across two contexts helped on bed images and hurt on car images on average. Neither of the two planned comparisons established a reliable average advantage. Intervals condition on the fitted models, feedback sets and two target contexts.
+Under greedy sparse editing, spreading feedback across two contexts improved accuracy on bed images while lowering it on car images, leaving neither prespecified contrast with a reliable average advantage. Paired bootstrap intervals condition on the fitted models, feedback draws, and fixed target contexts.
 
 | Prespecified comparison | Bed | Car | Equal-context mean | 97.5% paired image interval |
 |---|---:|---:|---:|---:|
@@ -54,4 +54,4 @@ The first check reconstructs all 4,000 development choices from a compact copy o
 
 The repository includes processed split metadata, cached features, small linear heads and saved scores. Original photographs, encoder weights, full intermediate candidate archives and local session records are excluded. See [data provenance](docs/reproduction.md#data-provenance) and the [earlier numerical portability check](docs/numerical-reproducibility.md).
 
-AI assistance covered literature review, design, implementation, execution, analysis, verification, figures and writing. The full disclosure is on page 8 of the report.
+I defined the overall project framework, guided the iterative experimental design, and made all final scientific decisions; AI tools assisted within that loop with drafting candidate plans, implementing and running code, analyzing results, generating figures, and editing prose (see Section 9.3 on page 8 of the report).
