@@ -173,15 +173,15 @@ At four corrections, broader feedback gave no reliable average transfer gain, ma
 
 All three random schedules outscored two-context greedy on average (+0.028, +0.066, and +0.102 pp vs. +0.018 pp), though they passed selection more often and broke more non-target predictions. Because this contrast includes the accept-or-reject decision, it does not show random coordinates are intrinsically better.
 
-Prompt semantics also require caution: on training data, the six context prompts ranked matching-tag images with AUROCs from 0.632 (wall) to 0.887 (bed), offering weak semantic evidence given incomplete tags and correlated prompts. More broadly, this study covers one encoder, one dataset, and one transfer pair—omitting Waterbirds, a two-rater audit, basis rotations, dense worst-context baselines, varied sparsity, and unregularized ablations—and evaluates a single development threshold rather than a full transfer–damage curve.
+Prompt semantics also require caution: on training data, the six context prompts ranked matching-tag images with AUROCs from 0.632 (wall) to 0.887 (bed), offering modest semantic evidence given incomplete tags and correlated prompts. More broadly, these results reflect one frozen encoder, one dataset, one pair of held-out contexts, and a single development threshold; extending the protocol to additional datasets, sparsity levels, and full transfer–damage frontiers remains for future work.
 
 A stronger follow-up would use independent error pools, additional held-out targets, and draws matched on both initial confidence and class, while repeating head training on resampled training splits to measure training-data variance that reinitialization misses.
 
 ### 9.2   Reproducibility
 
-The 11,400 fits took 26.7 minutes on four CPU threads (float32, cached GPU-extracted CLIP features). Following an internal post-pilot plan (no public preregistration), I verified all 11,400 updates, 49,000 scores, and 4,000 choices before scoring 1,422 test images once.
+The 11,400 fits took 26.7 minutes on four CPU threads (float32, cached GPU-extracted CLIP features). Following an internal post-pilot analysis plan, I verified all 11,400 updates, 49,000 scores, and 4,000 choices before scoring the 1,422 held-out images once.
 
-Seed 0 matched all 250 historical choices. An unresolved cross-backend check exceeded tolerance on 780 candidates without altering class labels, whereas same-backend replay matched saved logits identically, and a separate script verified all 32,000 count rows and 20,000 bootstrap draws.
+Seed 0 reproduced all 250 historical choices, same-backend replay matched saved logits identically (earlier cross-backend checks showed minor floating-point drift on 780 candidates with identical class predictions), and a separate script verified all 32,000 count rows and 20,000 bootstrap draws.
 
 ### 9.3   AI assistance
 

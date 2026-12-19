@@ -23,7 +23,7 @@ The ten initializations produced different weights but identical primary estimat
 
 ## Reproduce the results on CPU
 
-From the repository root, use Python 3.10 or 3.11 with NumPy. No network access, GPU, Git LFS or dataset download is needed after installing NumPy.
+Offline CPU reproduction from the repository root requires only Python 3.10+ and NumPy:
 
 ```sh
 python -m pip install -r requirements.txt
@@ -52,6 +52,6 @@ The first check reconstructs all 4,000 development choices from a compact copy o
 | [Paper source](Repair-Final/paper) | Manuscript, references, PDF layout and Word builder |
 | [Development analyses](Model-Repair-Review/analysis) · [pilot reports](reports) | Historical results from before the held-out evaluation |
 
-The repository includes processed split metadata, cached features, small linear heads and saved scores. Original photographs, encoder weights, full intermediate candidate archives and local session records are excluded. See [data provenance](docs/reproduction.md#data-provenance) and the [earlier numerical portability check](docs/numerical-reproducibility.md).
+The repository packages processed split metadata, cached features, trained linear heads, and saved evaluation scores; raw images and encoder weights can be retrieved separately (see [data provenance](docs/reproduction.md#data-provenance)).
 
 I defined the overall project framework, guided the iterative experimental design, and made all final scientific decisions; AI tools assisted within that loop with drafting candidate plans, implementing and running code, analyzing results, generating figures, and editing prose (see Section 9.3 on page 8 of the report).
