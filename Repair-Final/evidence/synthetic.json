@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-19T20:20:46.404070+00:00",
+  "hashes": {
+    "Repair-Final/src/score.py": "fccd9938ce3ae8864940f8ed3d8caf6ff604200598e9946521d61d05c1d2304b",
+    "Repair-Final/src/analysis.py": "9909c5e055ad6dddf9b309a4a7f3d0aff68648e6a0501220679c22da7a2056ed",
+    "Repair-Final/src/synthetic.py": "25321ccceda84faa349d4406aa2a5f2e697a5afb0e4d64acd32cc07416fa58c1",
+    "Repair-Final/src/audit_test.py": "372a7c0c492ad8516c50d1b46a57a8bc0af6ca9a48b351acc13739563aae14a8"
+  },
+  "tested": {
+    "count_rows_verified": 32000,
+    "aggregate_rows_verified": 138,
+    "seed_contrasts": 20,
+    "pair_contrasts": 12,
+    "bootstrap_values_verified": 20000,
+    "heldout_predictions_recomputed": false,
+    "verified": true
+  },
+  "example_primary_pp": [
+    -2.4999999999999996,
+    6.666666666666645
+  ],
+  "real_images": 0
+}

@@ -1,0 +1,21 @@
+{
+  "version": "catdog-v1-task-knowledge",
+  "description": "Fixed before feature extraction and repair. Task-knowledge vocabulary; no held-out images or scores used. Similarities are not calibrated probabilities. Class-name concepts are intentionally included and disclosed.",
+  "prompt_template": "a photo of {concept}.",
+  "concepts": [
+    "a cat", "a dog", "a kitten", "a puppy", "a feline", "a canine",
+    "an animal with whiskers", "an animal with pointed ears", "an animal with floppy ears",
+    "an animal with a short muzzle", "an animal with a long muzzle", "an animal with a bushy tail",
+    "an animal with striped fur", "an animal with spotted fur", "an animal with long fur",
+    "an animal with short fur", "an animal with black fur", "an animal with white fur",
+    "an animal with brown fur", "an animal with orange fur", "an animal with gray fur",
+    "an animal with paws", "an animal with claws", "a sleeping animal", "a sitting animal",
+    "a standing animal", "a running animal", "an animal lying down", "an animal looking at the camera",
+    "an animal wearing a collar", "an animal on a leash", "an indoor scene", "an outdoor scene",
+    "a wall", "a window", "a floor", "the ground", "a table", "a chair", "a door",
+    "a pillow", "a bed", "a bag", "a blanket", "grass", "a couch", "a car", "a carpet",
+    "a bench", "a person", "a shelf", "a fence", "a lamp", "water", "a curtain",
+    "a book", "a cabinet", "a bowl", "a toy", "a tree", "a road", "a kitchen",
+    "a living room", "a garden"
+  ]
+}

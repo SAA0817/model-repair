@@ -1,0 +1,17 @@
+{
+  "source": "fae0bce6213e57fec44d571a0aa05fe15449b19167c1713582d498953576608a",
+  "files": {
+    "baseline.csv": "12210c06503defd3a1d9d8d257996dcfa90fd5cb84781901e037c3c1b5dd8f4b",
+    "bootstrap.npy": "75e90d51e527b1387c988eecdac77d9208932ff8327cc403027c34f99a0caf74",
+    "image_contributions.csv": "9462d253341b117b0f6fbf1c36d213d923cd7588c522a466d7772b72ecb6a4e5",
+    "initial_stability.json": "64224f64821f9b3694fab1109e60345415f5c7e914f1297bfe9dd39d870246e1",
+    "methods.csv": "7b44bf2f8d378b5a7a1167504708ccf47d6fc484f5aca5ad9d539a870ee07462",
+    "methods_by_seed.csv": "929fb256003a6a15caf14dfce8a384595bad63ad4cae58612aa5bb95ef8f3074",
+    "primary.csv": "717f39e3d937a7eb588f817beaed8ea9d05448f1809a0bb37b372296d14a00fc",
+    "primary_by_pair.csv": "6debbb2287ca3b1e88d812e944972efd43f67b7151831623a157825f1f5b8a9f",
+    "primary_by_seed.csv": "270f3853ce0c4b6ca1809b768b7f02a1b690fc9d1ad9228c95117e411a30a433",
+    "random_replicas.csv": "4286a6c2ae8e5022c522f4f1141aae46f366fd4c8a3c15f473570f56e5706dde",
+    "raw_counts.csv": "c35960b5604f872d10d814dff494d3e309b44b74f5ed34a6b6b0947b418f4207",
+    "stability.csv": "fca3aa3cce94f7b5ffd24a2f79a94f0ef7d06f92b3715a656dcead4fd2692512"
+  }
+}

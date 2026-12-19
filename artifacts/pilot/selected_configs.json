@@ -1,0 +1,272 @@
+[
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 0,
+    "method": "M2_concept_dense_pooled",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 0,
+    "method": "M3_concept_sparse_pooled",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 0,
+    "method": "M4_concept_sparse_consistent",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 0,
+    "method": "M5_concept_dense_consistent",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 0,
+    "method": "M1_visual_dense_pooled",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 0,
+    "method": "M6_visual_dense_consistent",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 1,
+    "method": "M2_concept_dense_pooled",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 1,
+    "method": "M3_concept_sparse_pooled",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 1,
+    "method": "M4_concept_sparse_consistent",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 1,
+    "method": "M5_concept_dense_consistent",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 1,
+    "method": "M1_visual_dense_pooled",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 1,
+    "method": "M6_visual_dense_consistent",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 2,
+    "method": "M2_concept_dense_pooled",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 2,
+    "method": "M3_concept_sparse_pooled",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 2,
+    "method": "M4_concept_sparse_consistent",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 2,
+    "method": "M5_concept_dense_consistent",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 2,
+    "method": "M1_visual_dense_pooled",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "draw": 2,
+    "method": "M6_visual_dense_consistent",
+    "selected_preservation": null,
+    "selection": "no_repair"
+  }
+]

@@ -1,0 +1,1609 @@
+[
+  {
+    "block": "s0-c00-d00",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c00-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d00",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c00-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d00",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c00-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d00",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c00-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d00",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c00-d00-visual_dense_bias_pooled-p01-a03",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c00-d01",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c00-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d01",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c00-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d01",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c00-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d01",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c00-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d01",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c00-d01-visual_dense_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c00-d02",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c00-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d02",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c00-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d02",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c00-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d02",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c00-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d02",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c00-d02-visual_dense_bias_pooled-p01-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c00-d03",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c00-d03-concept_dense_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c00-d03",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c00-d03-concept_dense_fixed_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c00-d03",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c00-d03-concept_sparse_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c00-d03",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c00-d03-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c00-d03",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c00-d03-visual_dense_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c00-d04",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c00-d04-concept_dense_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c00-d04",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c00-d04-concept_dense_fixed_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c00-d04",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c00-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d04",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c00-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c00-d04",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c00-d04-visual_dense_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d00",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c01-d00-concept_dense_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d00",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c01-d00-concept_dense_fixed_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d00",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c01-d00-concept_sparse_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d00",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c01-d00-concept_sparse_consistent-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d00",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c01-d00-visual_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d01",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c01-d01-concept_dense_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d01",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c01-d01-concept_dense_fixed_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d01",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c01-d01-concept_sparse_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d01",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c01-d01-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d01",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c01-d01-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d02",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c01-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d02",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c01-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d02",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c01-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d02",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c01-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d02",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c01-d02-visual_dense_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d03",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c01-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d03",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c01-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d03",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c01-d03-concept_sparse_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d03",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c01-d03-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d03",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c01-d03-visual_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c01-d04",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c01-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d04",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c01-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d04",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c01-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d04",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c01-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c01-d04",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c01-d04-visual_dense_bias_pooled-p01-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c02-d00",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c02-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d00",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c02-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d00",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c02-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d00",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c02-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d00",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c02-d00-visual_dense_bias_pooled-p00-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c02-d01",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c02-d01-concept_dense_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c02-d01",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c02-d01-concept_dense_fixed_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c02-d01",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c02-d01-concept_sparse_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c02-d01",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c02-d01-concept_sparse_consistent-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c02-d01",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c02-d01-visual_dense_bias_pooled-p00-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c02-d02",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c02-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d02",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c02-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d02",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c02-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d02",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c02-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d02",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c02-d02-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d03",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c02-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d03",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c02-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d03",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c02-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d03",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c02-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d03",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c02-d03-visual_dense_bias_pooled-p00-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c02-d04",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c02-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d04",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c02-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d04",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c02-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d04",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c02-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c02-d04",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c02-d04-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c03-d00",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c03-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c03-d00",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c03-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c03-d00",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c03-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c03-d00",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c03-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c03-d00",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c03-d00-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c03-d01",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c03-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c03-d01",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c03-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c03-d01",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c03-d01-concept_sparse_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d01",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c03-d01-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d01",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c03-d01-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c03-d02",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c03-d02-concept_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d02",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c03-d02-concept_dense_fixed_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d02",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c03-d02-concept_sparse_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d02",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c03-d02-concept_sparse_consistent-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d02",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c03-d02-visual_dense_bias_pooled-p00-a03",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d03",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c03-d03-concept_dense_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d03",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c03-d03-concept_dense_fixed_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d03",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c03-d03-concept_sparse_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d03",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c03-d03-concept_sparse_consistent-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d03",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c03-d03-visual_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d04",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c03-d04-concept_dense_bias_pooled-p00-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d04",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c03-d04-concept_dense_fixed_bias_pooled-p00-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d04",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c03-d04-concept_sparse_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d04",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c03-d04-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c03-d04",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c03-d04-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d00",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c04-d00-concept_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d00",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c04-d00-concept_dense_fixed_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d00",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c04-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d00",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c04-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d00",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c04-d00-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d01",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c04-d01-concept_dense_bias_pooled-p02-a03",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d01",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c04-d01-concept_dense_fixed_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d01",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c04-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d01",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c04-d01-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d01",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c04-d01-visual_dense_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d02",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c04-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d02",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c04-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d02",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c04-d02-concept_sparse_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d02",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c04-d02-concept_sparse_consistent-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d02",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c04-d02-visual_dense_bias_pooled-p02-a03",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d03",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c04-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d03",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c04-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d03",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c04-d03-concept_sparse_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d03",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c04-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d03",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c04-d03-visual_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d04",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c04-d04-concept_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d04",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c04-d04-concept_dense_fixed_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d04",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c04-d04-concept_sparse_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c04-d04",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c04-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c04-d04",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c04-d04-visual_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c05-d00",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c05-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d00",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c05-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d00",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c05-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d00",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c05-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d00",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c05-d00-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d01",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c05-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d01",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c05-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d01",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c05-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d01",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c05-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d01",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c05-d01-visual_dense_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c05-d02",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c05-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d02",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c05-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d02",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c05-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d02",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c05-d02-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c05-d02",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c05-d02-visual_dense_bias_pooled-p00-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c05-d03",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c05-d03-concept_dense_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c05-d03",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c05-d03-concept_dense_fixed_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c05-d03",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c05-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d03",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c05-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d03",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c05-d03-visual_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c05-d04",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c05-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d04",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c05-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d04",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c05-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d04",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c05-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c05-d04",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c05-d04-visual_dense_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d00",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c06-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d00",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c06-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d00",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c06-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d00",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c06-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d00",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c06-d00-visual_dense_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d01",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c06-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d01",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c06-d01-concept_dense_fixed_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d01",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c06-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d01",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c06-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d01",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c06-d01-visual_dense_bias_pooled-p00-a03",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d02",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c06-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d02",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c06-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d02",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c06-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d02",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c06-d02-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d02",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c06-d02-visual_dense_bias_pooled-p01-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d03",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c06-d03-concept_dense_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d03",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c06-d03-concept_dense_fixed_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d03",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c06-d03-concept_sparse_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d03",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c06-d03-concept_sparse_consistent-p02-a03",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d03",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c06-d03-visual_dense_bias_pooled-p00-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c06-d04",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c06-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d04",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c06-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d04",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c06-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d04",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c06-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c06-d04",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c06-d04-visual_dense_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c07-d00",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c07-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d00",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c07-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d00",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c07-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d00",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c07-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d00",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c07-d00-visual_dense_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c07-d01",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c07-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d01",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c07-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d01",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c07-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d01",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c07-d01-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c07-d01",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c07-d01-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d02",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c07-d02-concept_dense_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c07-d02",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c07-d02-concept_dense_fixed_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c07-d02",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c07-d02-concept_sparse_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c07-d02",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c07-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d02",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c07-d02-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d03",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c07-d03-concept_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c07-d03",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c07-d03-concept_dense_fixed_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c07-d03",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c07-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d03",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c07-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d03",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c07-d03-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d04",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c07-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d04",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c07-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d04",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c07-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d04",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c07-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c07-d04",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c07-d04-visual_dense_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c08-d00",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c08-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d00",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c08-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d00",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c08-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d00",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c08-d00-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c08-d00",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c08-d00-visual_dense_bias_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c08-d01",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c08-d01-concept_dense_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c08-d01",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c08-d01-concept_dense_fixed_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c08-d01",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c08-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d01",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c08-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d01",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c08-d01-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d02",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c08-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d02",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c08-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d02",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c08-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d02",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c08-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d02",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c08-d02-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d03",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c08-d03-concept_dense_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c08-d03",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c08-d03-concept_dense_fixed_bias_pooled-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c08-d03",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c08-d03-concept_sparse_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c08-d03",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c08-d03-concept_sparse_consistent-p01-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c08-d03",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c08-d03-visual_dense_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c08-d04",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c08-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d04",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c08-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d04",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c08-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d04",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c08-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c08-d04",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c08-d04-visual_dense_bias_pooled-p02-a03",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c09-d00",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c09-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d00",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c09-d00-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d00",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c09-d00-concept_sparse_pooled-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c09-d00",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c09-d00-concept_sparse_consistent-p02-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c09-d00",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c09-d00-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d01",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c09-d01-concept_dense_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c09-d01",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c09-d01-concept_dense_fixed_bias_pooled-p00-a01",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c09-d01",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c09-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d01",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c09-d01-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d01",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c09-d01-visual_dense_bias_pooled-p02-a03",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c09-d02",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c09-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d02",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c09-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d02",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c09-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d02",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c09-d02-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d02",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c09-d02-visual_dense_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c09-d03",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c09-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d03",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c09-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d03",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c09-d03-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d03",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c09-d03-concept_sparse_consistent-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c09-d03",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c09-d03-visual_dense_bias_pooled-p02-a02",
+    "reason": "positive_feasible",
+    "tie_rule": "gain desc, broken asc, full weight+bias Delta norm asc, stable ID asc"
+  },
+  {
+    "block": "s0-c09-d04",
+    "method": "concept_dense_bias_pooled",
+    "candidate_id": "s0-c09-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d04",
+    "method": "concept_dense_fixed_bias_pooled",
+    "candidate_id": "s0-c09-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d04",
+    "method": "concept_sparse_pooled",
+    "candidate_id": "s0-c09-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d04",
+    "method": "concept_sparse_consistent",
+    "candidate_id": "s0-c09-d04-M0_concepts",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  },
+  {
+    "block": "s0-c09-d04",
+    "method": "visual_dense_bias_pooled",
+    "candidate_id": "s0-c09-d04-M0_visual",
+    "reason": "M0_no_strictly_positive_feasible_candidate"
+  }
+]

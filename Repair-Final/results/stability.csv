@@ -1,0 +1,17 @@
+q,method,n_blocks,same_choice,same_test_predictions,test_images_ever_changed
+1,dense,20,20,20,83
+1,fixed,20,20,20,82
+1,sparse,20,20,19,58
+1,worst,20,20,19,58
+1,visual,20,20,20,92
+1,rand0,20,20,18,48
+1,rand1,20,20,20,53
+1,rand2,20,20,20,47
+2,dense,30,30,30,91
+2,fixed,30,30,29,64
+2,sparse,30,30,30,68
+2,worst,30,29,26,55
+2,visual,30,30,30,107
+2,rand0,30,30,29,76
+2,rand1,30,30,30,69
+2,rand2,30,30,29,73

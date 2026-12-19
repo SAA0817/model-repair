@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-19T20:22:54.322044+00:00",
+  "hashes": {
+    "Repair-Final/src/diagnose.py": "903a0714a93bb8d90900ad774cdd6dd030bd3ca1769a77195ac2da4edf90ae4a",
+    "Repair-Final/evidence/training_tag_check.csv": "887cd74e8616dc2677649f128168dce4dd426708f61f26da0a03e15ba286f71c",
+    "Repair-Final/evidence/initial_accuracy.csv": "81cc7bd90191b67748bcb1871afeaed9b14de3776f7d412c55390729f8e879da",
+    "Repair-Final/evidence/feedback.csv": "38b9ff2cbaeb93d5f68687fa4aa7b4821ea09119d1660b7e02615af0c1c28567"
+  },
+  "note": "Training label retrieval and non-test diagnostics only. Exploratory. No data-dependent changes to selection."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "engineering_smoke_not_research_evidence",
+  "mode": "engineering_smoke",
+  "model_seeds": [0],
+  "initial_head_policy": "reuse_existing_seed0_no_search_unverified_original_seed_provenance",
+  "budget": 4,
+  "observed_environments": ["wall", "window", "ground", "table"],
+  "coverage": [1, 2],
+  "execution_conditions": [["wall"], ["wall", "window"]],
+  "draw_seeds": [20261115],
+  "preservation": [1.0],
+  "alpha": [0.0, 0.5, 1.0],
+  "k": 4,
+  "magnitude": 0.01,
+  "steps": 160,
+  "lr": 0.02,
+  "damage_budget": 0.01,
+  "max_candidates": 80,
+  "max_fits": 20,
+  "threads": 4,
+  "sources": {
+    "purpose": "Engineering smoke only: first q1 and q2 in fixed environment order, not outcome-based research selection",
+    "optimization": "configs/development_v2.json historical optimizer settings; unchanged full 160 steps",
+    "draw_seed": "First fixed development draw seed, no resampling based on outcomes",
+    "expected": "9 fits, 34 scores including 4 M0, 1440 update steps, 12 extra column-gradient passes",
+    "provenance_limit": "Current artifacts match historical non-test predictions; original seed and training-cache provenance remain unproven"
+  }
+}

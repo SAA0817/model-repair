@@ -1,0 +1,2 @@
+# Offline replay, choice checks, sensitivity analysis (Python 3.10–3.11)
+numpy==1.24.2

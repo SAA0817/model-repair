@@ -1,0 +1,13 @@
+{
+  "concepts": {
+    "distinct_test_vectors": 1,
+    "min_margin": 0.013106346130371094
+  },
+  "visual": {
+    "distinct_test_vectors": 1,
+    "min_margin": 0.014944002032279968
+  },
+  "min_selected_margin": 4.738569259643555e-06,
+  "baseline_ties": 0,
+  "selected_ties": 0
+}

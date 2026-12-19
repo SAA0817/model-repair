@@ -1,0 +1,108 @@
+[
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 1,
+    "environments": [
+      "wall"
+    ],
+    "draw": 0,
+    "reason": "wall, class 0: need 8 errors, have 7"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 1,
+    "environments": [
+      "window"
+    ],
+    "draw": 0,
+    "reason": "window, class 0: need 8 errors, have 3"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 1,
+    "environments": [
+      "ground"
+    ],
+    "draw": 0,
+    "reason": "ground, class 1: need 8 errors, have 2"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 1,
+    "environments": [
+      "table"
+    ],
+    "draw": 0,
+    "reason": "table, class 0: need 8 errors, have 7"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "window"
+    ],
+    "draw": 0,
+    "reason": "window, class 0: need 4 errors, have 3"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "ground"
+    ],
+    "draw": 0,
+    "reason": "ground, class 1: need 4 errors, have 2"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "table"
+    ],
+    "draw": 0,
+    "reason": "table, class 1: need 4 errors, have 3"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "window",
+      "ground"
+    ],
+    "draw": 0,
+    "reason": "window, class 0: need 4 errors, have 3"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "window",
+      "table"
+    ],
+    "draw": 0,
+    "reason": "window, class 0: need 4 errors, have 3"
+  },
+  {
+    "model_seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "ground",
+      "table"
+    ],
+    "draw": 0,
+    "reason": "ground, class 1: need 4 errors, have 2"
+  }
+]

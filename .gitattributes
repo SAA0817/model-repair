@@ -1,0 +1,8 @@
+# Preserve the exact input bytes checked by the experimental SHA-256 records.
+* -text
+*.npz binary
+*.npy binary
+*.png binary
+*.pdf binary
+*.docx binary
+

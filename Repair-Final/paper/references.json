@@ -1,0 +1,56 @@
+[
+  [
+    "P. W. Koh et al.",
+    "Concept Bottleneck Models",
+    "ICML, 2020",
+    "https://proceedings.mlr.press/v119/koh20a.html"
+  ],
+  [
+    "M. Yuksekgonul, M. Wang and J. Zou",
+    "Post-hoc Concept Bottleneck Models",
+    "ICLR, 2023",
+    "https://arxiv.org/abs/2205.15480"
+  ],
+  [
+    "H. Shah, A. Ilyas and A. Madry",
+    "Decomposing and Editing Predictions by Modeling Model Computation",
+    "ICML, 2024",
+    "https://proceedings.mlr.press/v235/shah24a.html"
+  ],
+  [
+    "T. LaBonte, V. Muthukumar and A. Kumar",
+    "Towards Last-layer Retraining for Group Robustness with Fewer Annotations",
+    "NeurIPS, 2023",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/hash/265bee74aee86df77e8e36d25e786ab5-Abstract.html"
+  ],
+  [
+    "S. Sagawa, P. W. Koh, T. B. Hashimoto and P. Liang",
+    "Distributionally Robust Neural Networks for Group Shifts: On the Importance of Regularization for Worst-Case Generalization",
+    "ICLR, 2020",
+    "https://arxiv.org/abs/1911.08731"
+  ],
+  [
+    "Y. Yang, H. Zhang, D. Katabi and M. Ghassemi",
+    "Change is Hard: A Closer Look at Subpopulation Shift",
+    "ICML, 2023",
+    "https://proceedings.mlr.press/v202/yang23s.html"
+  ],
+  [
+    "W. Liang and J. Zou",
+    "MetaShift: A Dataset of Datasets for Evaluating Contextual Distribution Shifts and Training Conflicts",
+    "ICLR, 2022",
+    "https://arxiv.org/abs/2202.06523"
+  ],
+  [
+    "A. Radford et al.",
+    "Learning Transferable Visual Models From Natural Language Supervision",
+    "ICML, 2021",
+    "https://proceedings.mlr.press/v139/radford21a.html"
+  ],
+  [
+    "G. C. Cawley and N. L. C. Talbot",
+    "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+    "Journal of Machine Learning Research, 2010",
+    "https://www.jmlr.org/papers/v11/cawley10a.html"
+  ]
+]

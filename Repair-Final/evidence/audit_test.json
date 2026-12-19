@@ -1,0 +1,10 @@
+{
+  "count_rows_verified": 32000,
+  "aggregate_rows_verified": 138,
+  "seed_contrasts": 20,
+  "pair_contrasts": 12,
+  "bootstrap_values_verified": 20000,
+  "heldout_predictions_recomputed": false,
+  "verified": true,
+  "analyzed_sha": "c7115cba67a744e30dafdfc2ef032c0310ca96c3812181a86df0f6db0a3a6c15"
+}

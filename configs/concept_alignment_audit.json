@@ -1,0 +1,15 @@
+{
+  "status": "awaiting_human_annotation_not_semantic_validation",
+  "seed": 20261120,
+  "concept_count": 64,
+  "sampling": {"train": {"top": 2, "random": 2}, "dev": {"top": 1, "random": 1}},
+  "pair_count": 384,
+  "max_seconds": 300,
+  "max_bytes": 524288000,
+  "input_sha256": {
+    "data/processed/metashift/manifest.json": "1c2328af5bf39b2c3c4ecd927e09430817a2e3f7acae1cf2fdb621a1b5b5a91b",
+    "configs/concepts.json": "e45d2247211b481fb63aa492883b17346f2512f0f9b79014d4e6f1c1ba3d123b",
+    "artifacts/features/metashift_clip.npz": "396ca460868e95a046c4b4371319916c2394023f51eaedf689c75a5110030f8a",
+    "artifacts/features/provenance.json": "5316530e357b0cdea984c19b6c0212f4f4f0c51f3d8e4a74578d9508401266ff"
+  }
+}

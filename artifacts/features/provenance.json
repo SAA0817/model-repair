@@ -1,0 +1,11 @@
+{
+  "manifest_sha256": "1c2328af5bf39b2c3c4ecd927e09430817a2e3f7acae1cf2fdb621a1b5b5a91b",
+  "concepts_sha256": "e45d2247211b481fb63aa492883b17346f2512f0f9b79014d4e6f1c1ba3d123b",
+  "checkpoint_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "encoder": "ViT-B-32",
+  "pretrained": "openai",
+  "device": "cuda",
+  "precision": "fp16",
+  "images": 3888,
+  "concepts": 64
+}

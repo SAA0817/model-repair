@@ -1,0 +1,28 @@
+[
+  {
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_development_v2.py",
+      "--run",
+      "artifacts/development_v2/seed0-20261118-full-8dbd26111b8640c99d3cf75c9f218b46",
+      "--evidence-dir",
+      "artifacts\\verification\\run-3959c69369f34ea9a36016b7f6f18682\\development"
+    ],
+    "exit_code": 1,
+    "wall_seconds": 107.75547560001723
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_concept_alignment.py",
+      "--run",
+      "artifacts/concept_alignment/run-929805dc7c354e74828ee539cb1a6e48",
+      "--evidence-dir",
+      "artifacts\\verification\\run-3959c69369f34ea9a36016b7f6f18682\\alignment"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 6.71160429995507
+  }
+]

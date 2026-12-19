@@ -1,0 +1,13 @@
+{
+  "pdf_sha256": "3a54aa086047d59726ebd5a9e1e3e54adabc9b3bd9506137a86d7e2f5838deec",
+  "docx_sha256": "3cdcab560bfa4729bd6b4474b80f4edad50f05cebee84c6406fc86c59599bdb2",
+  "source": "37d9d727ec7eaea88cdb7dc5f067b3ed1437d2a0b2e3bc27b5c814cfd6f2db62",
+  "body_pages": 8,
+  "reference_pages": 1,
+  "word_preview_pages": 9,
+  "unique_reference_links": 9,
+  "tables": 5,
+  "two_charts": true,
+  "paragraphs_match": true,
+  "sources_verified": true
+}

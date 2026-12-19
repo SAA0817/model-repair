@@ -1,0 +1,4 @@
+{
+  "review": "Visually reviewed contact sheet artifacts/audits/near_duplicate_review.jpg; all seven pairs show the same scene/image with compression, crop or negligible frame differences. Group conservatively before splitting; union context labels.",
+  "pairs": [["2364431","1591864"], ["2383945","1591911"], ["2408366","1592176"], ["2415243","2382396"], ["285822","2367272"], ["498173","2337954"], ["61571","2389777"]]
+}

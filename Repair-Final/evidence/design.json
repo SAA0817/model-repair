@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-19T20:07:41.483714+00:00",
+  "sha": {
+    "data/processed/metashift/manifest.json": "1c2328af5bf39b2c3c4ecd927e09430817a2e3f7acae1cf2fdb621a1b5b5a91b",
+    "artifacts/features/metashift_clip.npz": "396ca460868e95a046c4b4371319916c2394023f51eaedf689c75a5110030f8a",
+    "artifacts/features/provenance.json": "5316530e357b0cdea984c19b6c0212f4f4f0c51f3d8e4a74578d9508401266ff",
+    "configs/concepts.json": "e45d2247211b481fb63aa492883b17346f2512f0f9b79014d4e6f1c1ba3d123b",
+    "artifacts/initial/concepts_seed0.npz": "c51b7020a766887bd1f5c77f9081897338f94702e48bc1610e0597fd4e0ebc8d",
+    "artifacts/initial/visual_seed0.npz": "1995eaf1bcff20da074fa96cc44a032ddd1b82a40aa6acf14de2e47928b34905",
+    "scripts/run_development_v2.py": "6f7cdc2bd5e2453b8b178d50fdafbc06934d40d9a9b1975543d4e8d21b99fa78",
+    "repairlab/development_v2.py": "1a17eb7f8ebacd89eaaff3710327a41d7365ba66fc0a69bc37b5eb7c2d392e30",
+    "repairlab/core.py": "74abaa47e097e2407531f9d1b7c7ff41dd9014d9bc6b3a07bb2bdbc6e95c9294",
+    "configs/development_v2.json": "1a6c19b08878bd617224e209bd677d5be08d0d00d297d5fe7ad1173d06a09179",
+    "scripts/train_initial.py": "678fe57ff23f35e1b4175308dac67462daf91e1d073760c4673d78ced57a46d8",
+    "scripts/run_pilot.py": "02507747a6bf36ca873836988922cd2559444742bd20472a9a7296bb6f9139b5",
+    "configs/pilot.json": "3bcf8c6e9555f5a8beba9b803eb9d64dc965b7e73c16f2790ac318fe87da9872",
+    "Repair-Final/PLAN.md": "a8c4200d78ed3ef8bffed8c12f66769ea89d493e8550d4160fafeeda3abac9e2",
+    "Repair-Final/src/shared.py": "83a773fda0d5f143474d02c8635675a00eb65b69883bf3acedf9d0f257100202",
+    "Repair-Final/src/heads.py": "fcbf3835d6db53c5f3a32e82cafd51f2a7dda149358c35728c029398998ffa65"
+  },
+  "torch": "2.0.0+cu117",
+  "numpy": "1.24.2",
+  "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "backend": "PyTorch built with:\n  - C++ Version: 199711\n  - MSVC 193431937\n  - Intel(R) Math Kernel Library Version 2020.0.2 Product Build 20200624 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v2.7.3 (Git Hash 6dbeffbae1f23cbbeae17adb7b5b13f1f37c080e)\n  - OpenMP 2019\n  - LAPACK is enabled (usually provided by MKL)\n  - CPU capability usage: AVX2\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, CUDA_VERSION=11.7, CUDNN_VERSION=8.5.0, CXX_COMPILER=C:/actions-runner/_work/pytorch/pytorch/builder/windows/tmp_bin/sccache-cl.exe, CXX_FLAGS=/DWIN32 /D_WINDOWS /GR /EHsc /w /bigobj /FS -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOCUPTI -DLIBKINETO_NOROCTRACER -DUSE_FBGEMM -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, PERF_WITH_AVX512=1, TORCH_DISABLE_GPU_ASSERTS=OFF, TORCH_VERSION=2.0.0, USE_CUDA=ON, USE_CUDNN=ON, USE_EXCEPTION_PTR=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=OFF, USE_OPENMP=ON, USE_ROCM=OFF, \n",
+  "cpu_threads": 4,
+  "device": "cpu"
+}

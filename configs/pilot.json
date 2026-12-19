@@ -1,0 +1,18 @@
+{
+  "status": "pilot_only_not_final_preregistration",
+  "seed": 20261115,
+  "classes": ["cat", "dog"],
+  "observed_environments": ["wall", "window", "ground", "table"],
+  "held_out_environments": ["bed", "car"],
+  "fractions_observed": {"train": 0.4, "feedback_pool": 0.3, "reference": 0.1, "dev": 0.1, "test_seen": 0.1},
+  "fractions_held_out": {"train": 0.4, "test_unseen": 0.6},
+  "fractions_non_target": {"train": 0.4, "test_non_target": 0.6},
+  "feedback_budgets": [16, 32, 64],
+  "coverage": [1, 2, 4],
+  "feedback_draws": 3,
+  "model_seeds": [0],
+  "encoder": "ViT-B-32",
+  "pretrained": "openai",
+  "k": 4,
+  "damage_budget": 0.01
+}

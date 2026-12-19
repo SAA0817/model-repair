@@ -1,0 +1,15 @@
+# Additional packages for the CPU implementation and unit tests.
+-r requirements.txt
+torch==2.0.0
+pandas==2.3.3
+Pillow>=9.4
+# Optional original image/feature pipeline and historical plots
+torchvision==0.15.1
+open-clip-torch==2.24.0
+scikit-learn>=1.2
+requests>=2.28
+matplotlib>=3.7
+# Optional local manuscript build
+reportlab>=4
+python-docx>=1.1
+pypdf>=4

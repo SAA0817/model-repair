@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-19T20:36:40.116408+00:00",
+  "seconds": 3.3160247999985586,
+  "unique_images": 1422,
+  "model_decisions": 4000,
+  "baselines": 20,
+  "hashes": {
+    "Repair-Final/evidence/test_open.json": "c89ae6a5dbd75b370304292376e48d4d7135b9080ea7302501457a8d3165a46a",
+    "Repair-Final/evidence/freeze.json": "30ee75d390a2f814fe2ca782a921bfd6711ba876dc6910b571c00190a5c7faca",
+    "Repair-Final/run/heldout.npz": "fae0bce6213e57fec44d571a0aa05fe15449b19167c1713582d498953576608a"
+  }
+}

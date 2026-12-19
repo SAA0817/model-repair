@@ -1,0 +1,359 @@
+[
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 1,
+    "environments": [
+      "wall"
+    ],
+    "feasible": false,
+    "reason": "wall, class 0: need 8 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 1,
+    "environments": [
+      "window"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 8 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 1,
+    "environments": [
+      "ground"
+    ],
+    "feasible": false,
+    "reason": "ground, class 1: need 8 errors, have 2"
+  },
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 1,
+    "environments": [
+      "table"
+    ],
+    "feasible": false,
+    "reason": "table, class 0: need 8 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "window"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 4 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "ground"
+    ],
+    "feasible": false,
+    "reason": "ground, class 1: need 4 errors, have 2"
+  },
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "table, class 1: need 4 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "window",
+      "ground"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 4 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "window",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 4 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 2,
+    "environments": [
+      "ground",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "ground, class 1: need 4 errors, have 2"
+  },
+  {
+    "seed": 0,
+    "budget": 16,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "feasible": true,
+    "reason": null
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 1,
+    "environments": [
+      "wall"
+    ],
+    "feasible": false,
+    "reason": "wall, class 0: need 16 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 1,
+    "environments": [
+      "window"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 16 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 1,
+    "environments": [
+      "ground"
+    ],
+    "feasible": false,
+    "reason": "ground, class 0: need 16 errors, have 12"
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 1,
+    "environments": [
+      "table"
+    ],
+    "feasible": false,
+    "reason": "table, class 0: need 16 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "window"
+    ],
+    "feasible": false,
+    "reason": "wall, class 0: need 8 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "ground"
+    ],
+    "feasible": false,
+    "reason": "wall, class 0: need 8 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "wall, class 0: need 8 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 2,
+    "environments": [
+      "window",
+      "ground"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 8 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 2,
+    "environments": [
+      "window",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 8 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 2,
+    "environments": [
+      "ground",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "ground, class 1: need 8 errors, have 2"
+  },
+  {
+    "seed": 0,
+    "budget": 32,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 4 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 1,
+    "environments": [
+      "wall"
+    ],
+    "feasible": false,
+    "reason": "wall, class 0: need 32 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 1,
+    "environments": [
+      "window"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 32 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 1,
+    "environments": [
+      "ground"
+    ],
+    "feasible": false,
+    "reason": "ground, class 0: need 32 errors, have 12"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 1,
+    "environments": [
+      "table"
+    ],
+    "feasible": false,
+    "reason": "table, class 0: need 32 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "window"
+    ],
+    "feasible": false,
+    "reason": "wall, class 0: need 16 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "ground"
+    ],
+    "feasible": false,
+    "reason": "wall, class 0: need 16 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 2,
+    "environments": [
+      "wall",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "wall, class 0: need 16 errors, have 7"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 2,
+    "environments": [
+      "window",
+      "ground"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 16 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 2,
+    "environments": [
+      "window",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "window, class 0: need 16 errors, have 3"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 2,
+    "environments": [
+      "ground",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "ground, class 0: need 16 errors, have 12"
+  },
+  {
+    "seed": 0,
+    "budget": 64,
+    "coverage": 4,
+    "environments": [
+      "wall",
+      "window",
+      "ground",
+      "table"
+    ],
+    "feasible": false,
+    "reason": "wall, class 0: need 8 errors, have 7"
+  }
+]

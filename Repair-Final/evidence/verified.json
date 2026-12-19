@@ -1,0 +1,97 @@
+{
+  "seeds": 10,
+  "blocks": 500,
+  "options": 49000,
+  "unique_fits": 11400,
+  "decisions": 4000,
+  "prior_checked": 250,
+  "prior_discrepancies": [],
+  "unique_non_test_predictions": {
+    "concepts": 1,
+    "visual": 1
+  },
+  "unique_parameters": {
+    "concepts": 10,
+    "visual": 10
+  },
+  "unique_pool_error_sets": {
+    "concepts": 1,
+    "visual": 1
+  },
+  "unique_feedback_images": 42,
+  "feedback_slots": 200,
+  "most_frequent": 15,
+  "unique_sets": 50,
+  "cells": {
+    "ground_0": 16,
+    "ground_1": 41,
+    "table_0": 25,
+    "table_1": 15,
+    "wall_0": 29,
+    "wall_1": 19,
+    "window_0": 18,
+    "window_1": 19
+  },
+  "visual_feedback_errors": 163,
+  "stable": {
+    "dense": {
+      "same_winner_blocks": 50,
+      "same_dev_predictions": 50,
+      "active_q1": 80,
+      "active_q2": 100
+    },
+    "fixed": {
+      "same_winner_blocks": 50,
+      "same_dev_predictions": 50,
+      "active_q1": 80,
+      "active_q2": 110
+    },
+    "sparse": {
+      "same_winner_blocks": 50,
+      "same_dev_predictions": 50,
+      "active_q1": 90,
+      "active_q2": 70
+    },
+    "worst": {
+      "same_winner_blocks": 49,
+      "same_dev_predictions": 48,
+      "active_q1": 90,
+      "active_q2": 100
+    },
+    "visual": {
+      "same_winner_blocks": 50,
+      "same_dev_predictions": 50,
+      "active_q1": 140,
+      "active_q2": 210
+    },
+    "rand0": {
+      "same_winner_blocks": 50,
+      "same_dev_predictions": 50,
+      "active_q1": 70,
+      "active_q2": 120
+    },
+    "rand1": {
+      "same_winner_blocks": 50,
+      "same_dev_predictions": 50,
+      "active_q1": 60,
+      "active_q2": 130
+    },
+    "rand2": {
+      "same_winner_blocks": 50,
+      "same_dev_predictions": 50,
+      "active_q1": 90,
+      "active_q2": 120
+    }
+  },
+  "test_predictions": 0,
+  "utc": "2026-12-19T20:36:14.804788+00:00",
+  "seconds": 27.37899859999743,
+  "hashes": {
+    "Repair-Final/src/verify.py": "f8b3d28353f1e1ead2bebf8d491836d26d27b2903e92a1bb080917c88bb19c35",
+    "artifacts/development_v2/seed0-20261118-full-8dbd26111b8640c99d3cf75c9f218b46/selections.json": "85487eeaf5e85bada0fa75464d907b71f6a214e55d68f0192090c891607e5d14",
+    "Repair-Final/evidence/training_lock.json": "5d71a32d499504b636ee4bb03dd391d717f661e0048a64c9f13c8d6b18ef1499",
+    "Repair-Final/evidence/development_done.json": "95e0984c6d779472c6eabb00209838b08632a1794bd2bbf10651555ddf395874",
+    "Repair-Final/evidence/dev.csv": "2f939e45185efeb525ad84bbaa3a70e58f8242427024f290701238b10420f842",
+    "Repair-Final/run/selected.npz": "b27890df920ca03742f0877303478b364352b82519c07139ee7c0cebfe560ec5"
+  }
+}
