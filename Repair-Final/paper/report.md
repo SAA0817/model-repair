@@ -8,9 +8,9 @@ When repairing a classifier with four labeled mistakes, does splitting feedback 
 
 ## 1   Introduction
 
-Suppose a cat–dog classifier mistakes a dog near a window for a cat. Given four labeled corrections, should they all come from window scenes or be split with a second context? Ideally, an edit should also help on unseen settings like dogs in cars without breaking existing predictions, making repair a generalization problem rather than a purely local fix.
+Suppose a cat–dog classifier mistakes a dog near a window for a cat. Given four labeled corrections, should they all come from window scenes or be split with a second context? Ideally, an edit should also help on contexts excluded during repair, such as dogs in cars, without breaking existing predictions, making repair a generalization problem rather than a purely local fix.
 
-My proposal predicted that broader feedback would favor transferable edits. At a fixed four-error budget, I ask whether two-context feedback improves unseen transfer over one context, whether editing four named concept features outperforms dense last-layer retraining, and whether optimizing the worst-off feedback context limits collateral damage. I also add a matched random-column control to isolate the contribution of gradient-based feature choice.
+My proposal predicted that broader feedback would favor transferable edits. At a fixed four-error budget, I ask whether two-context feedback improves transfer to excluded contexts over one context, whether editing four named concept features outperforms dense last-layer retraining, and whether optimizing the worst-off feedback context limits collateral damage. I also add a matched random-column control to isolate the contribution of gradient-based feature choice.
 
 ## 2   Background
 
@@ -37,7 +37,7 @@ Although bed and car are excluded during repair, initial training includes 120 b
 
 The proposal specified 16, 32, or 64 errors, but the concept head made only 47 mistakes among 551 screened images, leaving just one of 33 budget–context combinations feasible. In that 16-error, four-context pilot, none of 54 candidates satisfied both development criteria; before final testing I cut the budget to four and added smaller edit scales, which the pilot does not separate.
 
-Single-context draws (q = 1) use two cats and two dogs, while two-context draws (q = 2) take one of each per context. Because ground has only two misclassified dogs, five draws without replacement across four singletons and six pairs produce 50 sets reusing 42 images across 200 slots (one image appears 15 times).
+Single-context draws (q = 1) use two cats and two dogs, while two-context draws (q = 2) take one of each per context. Because ground has only two misclassified dogs, five draws (without replacement within each draw) across four singletons and six pairs produce 50 sets reusing 42 images across 200 slots (one image appears 15 times).
 
 All methods see identical IDs within each draw. The visual head errs on 163 of 200 slots, and the mistaken concept head averages 67.5% confidence on singletons and 66.5% on pairs. Class balance is exact, though image identity and confidence vary, and finding four errors still requires screening the full pool.
 
@@ -108,7 +108,7 @@ Contrast A measures coverage for pooled greedy editing by subtracting the mean g
 
 @cap Squares show equal-weighted bed–car means with paired 97.5% intervals; A tests coverage and B tests column choice.
 
-Broadening feedback improved bed accuracy (+0.219 pp) while hurting car (−0.133 pp), averaging +0.043 pp [−0.141, +0.255]. Across all six pairs, bed never declined and car never improved. Gradient selection trailed random selection by −0.047 pp [−0.247, +0.134], mostly due to car; because both intervals cross zero, neither establishes a reliable average advantage or equivalence.
+Broadening feedback improved bed accuracy (+0.219 pp) while hurting car (−0.133 pp), averaging +0.043 pp [−0.141, +0.255]. Across all six pairs, bed never declined and car never improved. Gradient selection differed from random selection by −0.047 pp [−0.247, +0.134], driven largely by car; because both intervals cross zero, neither establishes a reliable average advantage or equivalence.
 
 @title Table 2. Paired transfer contrasts by feedback pair (pp).
 
@@ -137,7 +137,7 @@ At q = 2, greedy sparse editing gained +0.018 pp—nearly matching fixed-bias de
 
 Optimizing the worst feedback loss change raised two-context transfer from +0.018 to +0.045 pp and lowered non-target break from 0.078% to 0.063%, helping car at the expense of bed while weakest-cell accuracy still dipped slightly; differing edit rates make this comparison descriptive.
 
-Across 300 two-context greedy trials (reusing the 866 Other images), edits fixed 380 wrong predictions while breaking 190 of 244,500 initially correct ones. On the transfer split, the Page 3 example fixed two bed images and one car image while breaking three on bed and one on car.
+Across 300 two-context greedy trials (reusing the 866 Other images), edits fixed 380 wrong predictions while breaking 190 of 244,500 initially correct ones. On the transfer split, the Section 4.3 example fixed two bed images and one car image while breaking three on bed and one on car.
 
 ---
 ## 8   Sources of variance and effective sample size
@@ -181,7 +181,7 @@ A stronger follow-up would use independent error pools, additional held-out targ
 
 The 11,400 fits took 26.7 minutes on four CPU threads (float32, cached GPU-extracted CLIP features). Following an internal post-pilot analysis plan, I verified all 11,400 updates, 49,000 scores, and 4,000 choices before scoring the 1,422 held-out images once.
 
-Seed 0 reproduced all 250 historical choices, same-backend replay matched saved logits identically (earlier cross-backend checks showed minor floating-point drift on 780 candidates with identical class predictions), and a separate script verified all 32,000 count rows and 20,000 bootstrap draws.
+Seed 0 reproduced all 250 historical choices, same-backend replay matched saved logits identically (earlier cross-backend checks showed minor floating-point drift on 780 candidates with identical class predictions), and a separate script verified all 32,000 count rows and 20,000 bootstrap estimates (10,000 shared resamples across two contrasts).
 
 ### 9.3   AI assistance
 
