@@ -1,6 +1,6 @@
 # 何时能把分类器修复迁移到其他环境？
 
-这是 Junqi Mao 的 NYU Honors Machine Learning 项目。2026 年 12 月 19 日的这轮实验使用本地 CPU 与已缓存的 CLIP 特征完成。本目录保留实验记录、程序、逐图分数和正式报告。[仓库首页](../README.md) · [复现与数据说明](../docs/reproduction.md) · [额外敏感性分析](../docs/sensitivity.md)
+这是 Junqi Mao 的 NYU Honors Machine Learning 项目。本轮最终实验使用本地 CPU 与已缓存的 CLIP 特征完成。本目录保留实验记录、程序、逐图分数和正式报告。[仓库首页](../README.md) · [复现与数据说明](../docs/reproduction.md) · [额外敏感性分析](../docs/sensitivity.md)
 
 ## 先读结论
 
