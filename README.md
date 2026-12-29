@@ -1,45 +1,47 @@
-# When Does Explanation-Guided Model Repair Generalize Across Environments?
+# Which four mistakes should we correct?
 
-**Junqi Mao · Honors Machine Learning · New York University · Fall 2026**
+Junqi Mao · NYU Honors Machine Learning · Fall 2026
 
-[Read the report](Repair-Final/output/pdf/Junqi_Mao_Model_Repair_Final.pdf) · [Editable Word copy](Repair-Final/output/docx/Junqi_Mao_Model_Repair_Final.docx) · [中文说明](Repair-Final/README.md) · [Reproduction guide](docs/reproduction.md)
+**[Read the revised report](docs/report/)** · [PDF](docs/report/Junqi_Mao_Model_Repair_Revised.pdf) · [Word](docs/report/Junqi_Mao_Model_Repair_Revised.docx) · [Related papers](docs/related-work.md) · [Reproduce the results](docs/reproduction.md)
 
-A cat–dog classifier mislabels a dog photographed near a window. Given a fixed budget of four labeled mistakes, should all four come from window scenes or be split with a second context? This study tests how the resulting linear edits behave on two contexts excluded during repair: **bed** and **car**.
+A cat–dog classifier gets four photos wrong. If we can give it the correct labels, should we take all four mistakes from one setting or split them across two?
 
-## Main findings
+In one trial, I used two photos tagged “wall” and two tagged “window.” The repair fixed two of those mistakes. On 182 separate photos it got one more cat right and one more dog wrong. The total stayed at **168 correct**. Why did the rule accept the repair?
 
-Under greedy sparse editing, spreading feedback across two contexts improved accuracy on bed images while lowering it on car images, leaving neither prespecified contrast with a reliable average advantage. Paired bootstrap intervals condition on the fitted models, feedback draws, and fixed target contexts.
+I gave each animal and setting the same weight. The gain was one cat out of 18. The loss was one dog out of 19. That tiny difference was enough. On the bed and car test photos, the same edit fixed three errors and introduced four.
 
-| Prespecified comparison | Bed | Car | Equal-context mean | 97.5% paired image interval |
+## What happened across all six pairs of settings?
+
+I used four settings for repairs on MetaShift photos. Each pair combines two of wall, window, ground and table. I compared splitting four corrections across the pair with using all four from either setting, averaging the two alternatives. Bed and car appeared in initial training. I excluded them throughout repair, including the choice of which edit to keep.
+
+![Splitting the corrections helped on five of six pairs for bed photos and hurt on five for car photos. The other comparisons tied.](docs/report/transfer.png)
+
+The advantage on bed photos largely canceled the loss on car photos. The table gives changes in **percentage points**. The mean gives bed and car equal weight. The two planned comparisons have 97.5% intervals from resampling photos within each setting.
+
+| Comparison | Bed | Car | Mean | Interval for mean |
 |---|---:|---:|---:|---:|
-| Two feedback contexts minus corresponding singletons | +0.219 | −0.133 | +0.043 | [−0.141, +0.255] |
-| Gradient selection minus three random schedules, two contexts | +0.006 | −0.101 | −0.047 | [−0.247, +0.134] |
+| One setting vs. original | −0.164 | +0.114 | −0.025 | — |
+| Two settings vs. original | +0.055 | −0.019 | +0.018 | — |
+| Two settings vs. one | +0.219 | −0.133 | +0.043 | [−0.141, +0.255] |
+| Gradient vs. random feature selection | +0.006 | −0.101 | −0.047 | [−0.247, +0.134] |
 
-All changes are in percentage points relative to each policy's own initial classifier. [Exact results](Repair-Final/results/primary.csv) · [By environment pair](Repair-Final/results/primary_by_pair.csv) · [Non-target damage and other controls](Repair-Final/results/methods.csv)
+**Neither planned comparison gave a clear winner.** In each training run, the four-feature gradient rule kept the original classifier in 23 of 30 trials with two settings. Three edits helped on average across bed and car, and four hurt. Ten initializations gave the same counts. Only 42 distinct photos supplied the 200 feedback slots.
 
-![Coverage and column selection. Both paired intervals cross zero.](Repair-Final/qa/primary.png)
+[Primary results](Repair-Final/results/primary.csv) · [By pair](Repair-Final/results/primary_by_pair.csv) · [All methods](Repair-Final/results/methods.csv) · [How much can one photo matter?](docs/sensitivity.md)
 
-The ten initializations produced different weights but identical primary estimates. Among the 30 two-context greedy decisions per seed, 23 kept the original head, three improved transfer and four reduced it. The same 42 feedback images are reused across 50 draws. [Post-hoc sensitivity checks](docs/sensitivity.md) examine how much individual images and draw labels matter.
+## Check the numbers on a CPU
 
-## Reproduce the results on CPU
-
-Offline CPU reproduction from the repository root requires only Python 3.10+ and NumPy:
+Use Python 3.10 or 3.11 from the repository root. The saved scores let you check the results without fitting a model.
 
 ```sh
 python -m pip install -r requirements.txt
+python -B scripts/check_report.py
 python -B scripts/check_choices.py
 python -B Repair-Final/replay.py
 python -B scripts/sensitivity.py
 ```
 
-The first check reconstructs all 4,000 development choices from a compact copy of the development predictions. The second independently recounts 32,000 group records, reproduces both 10,000-draw bootstrap series and compares 13 CSV files containing 33,232 data rows. It works in a temporary directory. The final command runs the exploratory diagnostics separately.
-
-## Study design
-
-- **Data.** 3,888 deduplicated MetaShift cat and dog images. The four repair contexts are wall, window, ground and table. Bed and car can appear during initial training and in the text vocabulary. They are excluded from feedback, reference data and development selection.
-- **Models.** Frozen CLIP ViT-B/32 features with a 64-prompt concept head or a 512-dimensional visual head. The repair procedures update only the linear head.
-- **Controls.** Dense updates, fixed and free bias, pooled and worst-context objectives, and matched random choices of four columns. Every method can retain its original classifier.
-- **Evaluation.** The development rule requires a positive eight-cell mean gain and at most 1% of previously correct development predictions lost. A single locked evaluation covers 197 seen, 359 transfer and 866 non-target images. Damage on this evaluation never changes the chosen models.
+The first script traces the opening example and rebuilds the six comparisons in the figure. The next two check all 4,000 choices and reproduce 13 result tables and both sets of 10,000 bootstrap estimates. The last script examines how the answer depends on individual images. See the [full guide](docs/reproduction.md) for checksums and training instructions.
 
 ## Repository map
 
@@ -49,9 +51,13 @@ The first check reconstructs all 4,000 development choices from a compact copy o
 | [Final experiment](Repair-Final/src) | Training, model selection, freeze, scoring, analysis and checks |
 | [Classifier and repair code](repairlab) · [configs](configs) · [tests](tests) | Shared implementation, feature vocabulary and tests |
 | [Evidence](Repair-Final/evidence) · [results](Repair-Final/results) · [diagnostics](Repair-Final/diagnostics) | Reproduction records, unrounded tables and sensitivity to the feedback sample |
-| [Paper source](Repair-Final/paper) | Manuscript, references, PDF layout and Word builder |
+| [Original paper source](Repair-Final/paper) | Original text, references and build scripts |
 | [Development analyses](Model-Repair-Review/analysis) · [pilot reports](reports) | Historical results from before the held-out evaluation |
 
-The repository packages processed split metadata, cached features, trained linear heads, and saved evaluation scores; raw images and encoder weights can be retrieved separately (see [data provenance](docs/reproduction.md#data-provenance)).
+The archive includes the split assignments, saved CLIP features, fitted classifiers and predictions. See [data sources](docs/reproduction.md#data-provenance) for the original images and encoder.
 
-I defined the overall project framework, guided the iterative experimental design, and made all final scientific decisions; AI tools assisted within that loop with drafting candidate plans, implementing and running code, analyzing results, generating figures, and editing prose (see Section 9.3 on page 8 of the report).
+## Earlier version and credits
+
+[Original course PDF](Repair-Final/output/pdf/Junqi_Mao_Model_Repair_Final.pdf) · [Original Word file](Repair-Final/output/docx/Junqi_Mao_Model_Repair_Final.docx) · [原版中文说明](Repair-Final/README.md)
+
+I chose the questions and made the final experimental decisions. AI tools assisted with the research, code, analysis, figures and writing, including this revision. The original experiment and course report are unchanged.

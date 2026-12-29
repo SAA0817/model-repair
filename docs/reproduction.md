@@ -1,6 +1,6 @@
 # Reproduction guide
 
-The main report is [here](../Repair-Final/output/pdf/Junqi_Mao_Model_Repair_Final.pdf). The archived run is complete. The commands in the first section verify it without training a model or running test inference.
+The [revised report](report/) draws on the same experiment as the [course report](../Repair-Final/output/pdf/Junqi_Mao_Model_Repair_Final.pdf). These commands use saved predictions. They require no new training or inference.
 
 ## Offline checks
 
@@ -9,15 +9,18 @@ Use Python 3.10 or 3.11 and NumPy 1.24.2. Run from the repository root without P
 ```sh
 python -m pip install -r requirements.txt
 python -B scripts/check_snapshot.py
+python -B scripts/check_report.py
 python -B scripts/check_choices.py
 python -B Repair-Final/replay.py
 python -B Repair-Final/qa/check_inputs.py
 python -B scripts/sensitivity.py
 ```
 
+[The report checker](../scripts/check_report.py) first locates the earliest accepted two-setting edit in run 0 for the four-feature gradient rule. It finds block 22 in the [development log](../Repair-Final/evidence/dev.csv) before reading test outcomes. The group sizes in Section 1 come from the saved development split. For Table 1 it counts fixes and new errors on the bed and car photos. It also rebuilds the six comparisons in Figure 1 from the per-photo scores, checks agreement across the ten runs and counts the distinct feedback photos.
+
 1. **Development.** The archive has 50 feedback sets per initialization, ten initializations, eight policy streams (five methods and three random schedules) and twelve scores per stream. The 48,000 entries plus 1,000 initial-head entries give 49,000 scores. The choice checker reconstructs feedback IDs, the three random column schedules, the eight-cell development objective, the damage rule and the tie order. It checks all 4,000 decisions against the exact policies sent to evaluation.
 2. **Held-out results.** [The replay](../Repair-Final/replay.py) checks the recorded input and output hashes. A second counting implementation verifies all 32,000 group records, including overlapping subgroup summaries. It then regenerates the 13 tables, 33,232 data rows and 20,000 bootstrap values in temporary storage.
-3. **Inputs and Figure 1.** The metadata check verifies that source IDs stay together after deduplication, that the two transfer tags are absent from repair data, and that 60 historical means match the development tables. The earlier [cross-fitting script](../Model-Repair-Review/analysis/reproduce.py) documents the original calculation. It requires the old per-candidate files, which are excluded from this checkout. The stored per-draw and per-partition tables support the figure check directly.
+3. **Inputs and Figure 1 of the original report.** The metadata check verifies that source IDs stay together after deduplication, that the two transfer tags are absent from repair data, and that 60 historical means match the development tables. The earlier [cross-fitting script](../Model-Repair-Review/analysis/reproduce.py) documents the original calculation. It requires the old per-candidate files, which are excluded from this checkout. The stored per-draw and per-partition tables support the figure check directly.
 4. **Exploration.** [Sensitivity](sensitivity.md) reuses the archived results. Its leave-one-out estimates and separate target comparisons were added after the primary analysis.
 
 ### Files and verification boundaries
@@ -81,4 +84,6 @@ The split uses [MetaShift](https://github.com/Weixin-Liang/MetaShift) contextual
 
 ## Paper files
 
-The [PDF](../Repair-Final/output/pdf/Junqi_Mao_Model_Repair_Final.pdf) and [DOCX](../Repair-Final/output/docx/Junqi_Mao_Model_Repair_Final.docx) are ready to read. [Manuscript text](../Repair-Final/paper/report.md) uses explicit page and figure markers. For local drafting, run `python -B Repair-Final/paper/layout.py --preview` on Windows with Georgia and Arial installed. The Word builder uses the final PDF, its saved layout coordinates and Poppler's `pdftoppm`. Keep edits in a separate copy to preserve the original evidence.
+Read the revised edition [online](report/), as a [PDF](report/Junqi_Mao_Model_Repair_Revised.pdf) or in [Word](report/Junqi_Mao_Model_Repair_Revised.docx). The new figure uses the six coverage rows of [the pairwise results](../Repair-Final/results/primary_by_pair.csv).
+
+The original [PDF](../Repair-Final/output/pdf/Junqi_Mao_Model_Repair_Final.pdf) and [DOCX](../Repair-Final/output/docx/Junqi_Mao_Model_Repair_Final.docx) are ready to read. [Manuscript text](../Repair-Final/paper/report.md) uses explicit page and figure markers. For local drafting, run `python -B Repair-Final/paper/layout.py --preview` on Windows with Georgia and Arial installed. The Word builder uses the final PDF, its saved layout coordinates and Poppler's `pdftoppm`. Keep edits in a separate copy to preserve the original evidence.
