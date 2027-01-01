@@ -1,5 +1,9 @@
 # Which four mistakes should we correct?
 
+[![Verify](https://img.shields.io/github/actions/workflow/status/SAA0817/model-repair/verify.yml?branch=main&style=flat&label=verify)](https://github.com/SAA0817/model-repair/actions/workflows/verify.yml)
+[![License: MIT / CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2F%20CC--BY--4.0-blue?style=flat)](LICENSE)
+[![Python 3.10 | 3.11](https://img.shields.io/badge/python-3.10%20%7C%203.11-blue?style=flat)](requirements.txt)
+
 Junqi Mao · NYU Honors Machine Learning · Fall 2026
 
 **[Read the revised report](docs/report/)** · [PDF](docs/report/Junqi_Mao_Model_Repair_Revised.pdf) · [Word](docs/report/Junqi_Mao_Model_Repair_Revised.docx) · [Related papers](docs/related-work.md) · [Reproduce the results](docs/reproduction.md)
@@ -56,8 +60,23 @@ The first script traces the opening example and rebuilds the six comparisons in 
 
 The archive includes the split assignments, saved CLIP features, fitted classifiers and predictions. See [data sources](docs/reproduction.md#data-provenance) for the original images and encoder.
 
-## Earlier version and credits
+> **Frozen study boundary:** 89 experimental files—`Repair-Final/{PLAN.md,DIAGNOSTICS.md,src,run,results,evidence}`, core configs/inputs, and locked historical records listed in `Repair-Final/evidence/{freeze,supplement,test_done,analyzed}.json`—are cryptographically immutable so offline replay remains exact. `.gitattributes` sets `* -text` to preserve exact file bytes across operating systems. After editing non-frozen docs or tooling, refresh root `SHA256SUMS.txt` with `python -B scripts/update_checksums.py`.
 
-[Original course PDF](Repair-Final/output/pdf/Junqi_Mao_Model_Repair_Final.pdf) · [Original Word file](Repair-Final/output/docx/Junqi_Mao_Model_Repair_Final.docx) · [原版中文说明](Repair-Final/README.md)
+## Earlier version, license and citation
+
+[Original course PDF](Repair-Final/output/pdf/Junqi_Mao_Model_Repair_Final.pdf) · [Original Word file](Repair-Final/output/docx/Junqi_Mao_Model_Repair_Final.docx) · [原版中文说明 (ZH)](Repair-Final/README.md)
 
 I chose the questions and made the final experimental decisions. AI tools assisted with the research, code, analysis, figures and writing, including this revision. The original experiment and course report are unchanged.
+
+- **License:** Source code is licensed under the [MIT License](LICENSE). Research reports, figures, documentation and derived experimental result archives are licensed under [CC BY 4.0](docs/report/LICENSE).
+- **Citation:** See [CITATION.cff](CITATION.cff) or use:
+
+```bibtex
+@misc{mao2026modelrepair,
+  author       = {Junqi Mao},
+  title        = {Which Four Mistakes Should We Correct? Explanation-Guided Model Repair Across MetaShift Environments},
+  year         = {2026},
+  howpublished = {\url{https://github.com/SAA0817/model-repair}},
+  note         = {NYU CSCI-GA 3033 Honors Machine Learning}
+}
+```

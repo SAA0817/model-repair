@@ -9,6 +9,7 @@ Use Python 3.10 or 3.11 and NumPy 1.24.2. Run from the repository root without P
 ```sh
 python -m pip install -r requirements.txt
 python -B scripts/check_snapshot.py
+python -B scripts/update_checksums.py --check
 python -B scripts/check_report.py
 python -B scripts/check_choices.py
 python -B Repair-Final/replay.py
@@ -28,8 +29,14 @@ python -B scripts/sensitivity.py
 - [Freeze record](../Repair-Final/evidence/freeze.json) contains the original 557 hashes. The checkout includes 57 of those files verbatim. The other 500 are detailed `run/s*/b*.npz` candidate archives, about 1 GB in total. Their original names and digests remain in the record. The archive is an internal time-stamped record following pilot results, without public preregistration.
 - [Choice export](../scripts/export_choices.py) verified all 500 block hashes locally before exporting `Repair-Final/run/choices.npz`. It stores development correctness flags, norms, feedback row indices and column IDs. The export was produced after the main study. It supports decision checks, but a fresh clone cannot independently reconstruct every original candidate logit without refitting.
 - `Repair-Final/run/heldout.npz` contains 1,422 image IDs, labels, environments, splits, baseline logits, selected logits and policy indices. Replaying it does not generate new observations. Saved weights for the small linear heads and retained edits are also included.
-- [Historical numerical check](numerical-reproducibility.md) documents 780 seed-0 candidates outside the original cross-backend tolerance with no class-label changes. The original failed check remains recorded. In the archived command log the absolute Python executable path was replaced with `python`.
+- [Historical numerical check (ZH)](numerical-reproducibility.md) documents 780 seed-0 candidates outside the original cross-backend tolerance with no class-label changes. The original failed check remains recorded. In the archived command log the absolute Python executable path was replaced with `python`.
 - [Package checksums](../SHA256SUMS.txt) cover the files included in this Git snapshot. They are separate from the original experiment freeze.
+
+### Frozen study boundary and `.gitattributes`
+
+- **89 experimental files are immutable:** `Repair-Final/PLAN.md`, `Repair-Final/DIAGNOSTICS.md`, `Repair-Final/src/*`, `Repair-Final/run/*`, `Repair-Final/results/*`, `Repair-Final/evidence/*`, plus the locked inputs, configs, scripts and historical reports recorded in `Repair-Final/evidence/{freeze,supplement,test_done,analyzed}.json` (including [the historical pilot report (ZH)](../reports/2026-11-17-full-experimental-report.md) and [the development protocol (ZH)](experimental-protocol-v2.md)). Do not modify these files in place; keep any new work in a separate replication directory or outside the frozen paths.
+- **Line-ending preservation:** `.gitattributes` sets `* -text` so Git checks out the exact stored bytes (LF/CRLF) on Windows, Linux and macOS, ensuring SHA-256 verification succeeds identically across platforms.
+- **Snapshot checksum updates:** After editing non-frozen documentation or helper tooling, run `python -B scripts/update_checksums.py` to refresh root `SHA256SUMS.txt` (it verifies all frozen study digests first and refuses to proceed if any frozen file changed). Use `python -B scripts/update_checksums.py --check` to verify no drift.
 
 ## Optional research environment
 
@@ -48,7 +55,9 @@ Prepare a separate directory with the recorded input files and no run outputs. T
 python -B scripts/prepare_replication.py ../repair-replication
 ```
 
-For a **new** CPU run, change to the newly created directory. The original run took about 27 minutes for the candidate fits. Allow at least 2 GiB of free space. The example uses PowerShell and stops on the first error.
+For a **new** CPU run, change to the newly created directory. The original run took about 27 minutes for the candidate fits. Allow at least 2 GiB of free space. The examples below stop on the first error.
+
+**PowerShell (Windows):**
 
 ```powershell
 $env:CUDA_VISIBLE_DEVICES = '-1'
@@ -64,7 +73,24 @@ python -B Repair-Final/src/score.py freeze
 if ($LASTEXITCODE -ne 0) { throw 'Freeze failed' }
 ```
 
+**Bash (Linux / macOS):**
+
+```bash
+set -euo pipefail
+export CUDA_VISIBLE_DEVICES=-1
+export OMP_NUM_THREADS=4
+export MKL_NUM_THREADS=4
+export OPENBLAS_NUM_THREADS=1
+export PYTHONUTF8=1
+for step in heads fit synthetic diagnose sealaux verify; do
+  python -B "Repair-Final/src/${step}.py"
+done
+python -B Repair-Final/src/score.py freeze
+```
+
 Inspect the new verification record before a one-time evaluation. The pipeline intentionally checks the historical choice IDs and the training backend. If a check fails, record the discrepancy before scoring. Keep the test marker intact.
+
+**PowerShell (Windows):**
 
 ```powershell
 python -B Repair-Final/src/score.py evaluate
@@ -73,6 +99,17 @@ foreach ($step in 'analysis','audit_test','secondary') {
   python -B "Repair-Final/src/$step.py"
   if ($LASTEXITCODE -ne 0) { throw "Stopped at $step" }
 }
+python -B Repair-Final/replay.py
+```
+
+**Bash (Linux / macOS):**
+
+```bash
+set -euo pipefail
+python -B Repair-Final/src/score.py evaluate
+for step in analysis audit_test secondary; do
+  python -B "Repair-Final/src/${step}.py"
+done
 python -B Repair-Final/replay.py
 ```
 

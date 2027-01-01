@@ -1,9 +1,12 @@
 """Build a factual report from saved pilot outputs; never score final test data."""
+import argparse
 from collections import Counter
 import hashlib
 import itertools
 import json
+import os
 from pathlib import Path
+import sys
 
 import matplotlib
 matplotlib.use('Agg')
@@ -12,9 +15,45 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT/'reports'
-FIG = OUT/'figures'
-FIG.mkdir(parents=True, exist_ok=True)
+FROZEN_OUT = (ROOT / 'reports').resolve()
+
+
+def parse_args():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        '--output',
+        type=Path,
+        help='Directory to write generated report, CSV, provenance, and figures.',
+    )
+    parser.add_argument(
+        '--dry-run',
+        action='store_true',
+        help='Validate pilot assertions and render the Markdown report in memory without writing files.',
+    )
+    parser.add_argument(
+        '--allow-overwrite-frozen',
+        action='store_true',
+        help='Explicitly permit writing into reports/, which contains hash-locked 2026-11-17-full-experimental-report.md.',
+    )
+    args = parser.parse_args()
+    if not args.dry_run and args.output is None:
+        sys.exit(
+            'Refusing to overwrite hash-locked reports/2026-11-17-full-experimental-report.md '
+            '(locked in Repair-Final/evidence/supplement.json). Pass --dry-run or --output <dir>.'
+        )
+    out = FROZEN_OUT if args.output is None else args.output.resolve()
+    if not args.dry_run and out == FROZEN_OUT and not args.allow_overwrite_frozen:
+        sys.exit(
+            'Refusing to overwrite hash-locked reports/2026-11-17-full-experimental-report.md. '
+            'Use a separate --output directory or pass --allow-overwrite-frozen.'
+        )
+    return args, out
+
+
+ARGS, OUT = parse_args()
+FIG = OUT / 'figures'
+if not ARGS.dry_run:
+    FIG.mkdir(parents=True, exist_ok=True)
 
 
 def load(path):
@@ -27,7 +66,8 @@ def table(headers, rows):
 
 
 def link(label, path):
-    return f'[{label}](<{(ROOT/path).as_posix()}>)'
+    rel = os.path.relpath(ROOT / path, OUT).replace('\\', '/')
+    return f'[{label}]({rel})'
 
 
 records = load('artifacts/pilot/development_results.json')
@@ -70,7 +110,8 @@ ax.axhline(8, color='#b91c1c', linestyle='--', label='B=16, q=1: need 8 per clas
 ax.set(xticks=x, xticklabels=errors.index, ylabel='Initial-model errors in feedback pool',
        ylim=(0,15), title='Feedback availability limits the coverage experiment')
 ax.legend(fontsize=9)
-fig.savefig(FIG/'feedback_availability.png', dpi=180)
+if not ARGS.dry_run:
+    fig.savefig(FIG/'feedback_availability.png', dpi=180)
 plt.close(fig)
 
 fig, axes = plt.subplots(1,2,figsize=(13,5.2),constrained_layout=True)
@@ -87,7 +128,8 @@ axes[1].set(xlabel='Feedback accuracy gain (pp)',ylabel='Development macro-group
 axes[0].legend(fontsize=8,loc='lower left',ncol=2)
 axes[1].legend(fontsize=8,ncol=3,loc='lower left')
 fig.suptitle('All 54 development-only candidates; overlapping points are possible',fontsize=12)
-fig.savefig(FIG/'development_tradeoffs.png',dpi=180)
+if not ARGS.dry_run:
+    fig.savefig(FIG/'development_tradeoffs.png',dpi=180)
 plt.close(fig)
 
 initial_rows = []
@@ -450,22 +492,26 @@ sources = '\n\n'.join([
 ])
 replacements = {'INITIAL':initial_table,'FEAS':feas_table,'MEANS':mean_table,'ALL':all_table,
                 'SPLITS':split_table,'EDITS':edit_table,'OVERLAP':overlap_table,'SOURCES':sources,
-                'FEEDBACK_FIG':f'![反馈错误数量]({(FIG/"feedback_availability.png").as_posix()})',
-                'TRADEOFF_FIG':f'![开发阶段收益与损害]({(FIG/"development_tradeoffs.png").as_posix()})',
+                'FEEDBACK_FIG':'![反馈错误数量](figures/feedback_availability.png)',
+                'TRADEOFF_FIG':'![开发阶段收益与损害](figures/development_tradeoffs.png)',
                 'CONCEPTS':table(['编号（从 0 开始）','概念'],list(enumerate(concepts))),
                 'HASHES':table(['对象','SHA-256'],[[k,v] for k,v in provenance.items() if k.endswith('sha256')])}
 for key,value in replacements.items():
     text=text.replace('@@'+key+'@@',value)
 assert '@@' not in text
-report=OUT/'2026-11-17-full-experimental-report.md'
-report.write_text(text,encoding='utf-8')
-df.to_csv(OUT/'pilot_report_values.csv',index=False)
-inputs=['artifacts/pilot/development_results.json','artifacts/pilot/selected_configs.json',
-        'artifacts/initial/development_audit.csv','data/processed/metashift/split_counts.csv']
-(OUT/'report_provenance.json').write_text(json.dumps({
-    'report_date':'2026-11-17','scope':'saved development pilot only; no test scoring',
-    'inputs':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in inputs},
-    'candidate_count':len(records),'selected_repairs':0,
-    'report_sha256':hashlib.sha256(report.read_bytes()).hexdigest()},indent=2),encoding='utf-8')
-print(f'Report: {report}')
-print(f'Characters: {len(text)}; candidates: {len(records)}; figures: 2')
+assert ROOT.as_posix() not in text
+if ARGS.dry_run:
+    print(f'DRY RUN OK: {len(text)} chars; {len(records)} candidates; relative links verified; no files written.')
+else:
+    report=OUT/'2026-11-17-full-experimental-report.md'
+    report.write_text(text,encoding='utf-8')
+    df.to_csv(OUT/'pilot_report_values.csv',index=False)
+    inputs=['artifacts/pilot/development_results.json','artifacts/pilot/selected_configs.json',
+            'artifacts/initial/development_audit.csv','data/processed/metashift/split_counts.csv']
+    (OUT/'report_provenance.json').write_text(json.dumps({
+        'report_date':'2026-11-17','scope':'saved development pilot only; no test scoring',
+        'inputs':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in inputs},
+        'candidate_count':len(records),'selected_repairs':0,
+        'report_sha256':hashlib.sha256(report.read_bytes()).hexdigest()},indent=2),encoding='utf-8')
+    print(f'Report: {report}')
+    print(f'Characters: {len(text)}; candidates: {len(records)}; figures: 2')

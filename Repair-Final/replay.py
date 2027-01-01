@@ -27,7 +27,15 @@ def main():
     if (D/'SHA256SUMS.txt').exists():
         for text in (D/'SHA256SUMS.txt').read_text(encoding='utf8').splitlines():
             h,p=text.split('  ',1)
-            assert sha(D/p)==h,p
+            target=(D/p).resolve()
+            assert target.is_relative_to(D) and sha(target)==h,p
+    elif (D.parent/'SHA256SUMS.txt').exists():
+        root=D.parent
+        for text in (root/'SHA256SUMS.txt').read_text(encoding='utf8').splitlines():
+            h,p=text.split('  ',1)
+            if p.startswith('Repair-Final/'):
+                target=(root/p).resolve()
+                assert target.is_relative_to(root) and sha(target)==h,p
     frozen=load(ev/'freeze.json');done=load(ev/'test_done.json');analysis=load(ev/'analyzed.json')
     assert sha(ev/'freeze.json')==load(ev/'test_open.json')['freeze_sha256']
     assert sha(ev/'analyzed.json')==load(ev/'audit_test.json')['analyzed_sha']
