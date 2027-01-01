@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, code, or report, please cite it as below."
+type: software
+title: "model-repair: Explanation-guided model repair across MetaShift environments"
+authors:
+  - family-names: Mao
+    given-names: Junqi
+    affiliation: "New York University"
+repository-code: "https://github.com/SAA0817/model-repair"
+url: "https://github.com/SAA0817/model-repair"
+abstract: >-
+  Empirical study of explanation-guided model repair across MetaShift
+  environments under a fixed four-mistake feedback budget, including matched
+  single- vs. two-setting feedback experiments, random-column controls,
+  cryptographically frozen held-out evaluation records, CPU replay tools, and
+  revised/course reports.
+keywords:
+  - model-repair
+  - interpretability
+  - metashift
+  - clip
+  - spurious-correlations
+  - concept-bottleneck-models
+  - reproducible-research
+  - pytorch
+license: MIT
+date-released: "2026-12-29"

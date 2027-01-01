@@ -1,0 +1,28 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Junqi Mao
+
+The research reports, prose documentation, figures, tables, and derived
+experimental result archives in this repository (including `docs/report/`,
+`Repair-Final/output/`, `Repair-Final/results/`, `Repair-Final/diagnostics/`,
+and `reports/`) are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by/4.0/
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format for any
+  purpose, even commercially.
+- Adapt — remix, transform, and build upon the material for any purpose, even
+  commercially.
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made. You may do so in any reasonable
+  manner, but not in any way that suggests the licensor endorses you or your
+  use.
+
+Note: Software source code in this repository is licensed separately under the
+MIT License (see the root `LICENSE` file). Upstream dataset metadata and
+pretrained encoders retain their original licenses (see `docs/reproduction.md`).
